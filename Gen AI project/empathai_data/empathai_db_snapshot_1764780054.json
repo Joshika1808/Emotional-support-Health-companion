@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "project_title": "EmpathAI ULTIMATE \u2014 Advanced Emotional & Health Companion",
+    "author_name": "Poola Joshika",
+    "roll_number": "8919806857",
+    "department": "CSE / AI & ML",
+    "college": "Your College Name Here",
+    "supervisor": "Bahubali",
+    "year": "2025"
+  },
+  "users": {
+    "demo_user": {
+      "created_at": "2025-12-03 21:32:44",
+      "sessions": 2,
+      "messages": 0,
+      "mood_history": []
+    },
+    "Joshik": {
+      "created_at": "2025-12-03 21:52:29",
+      "sessions": 1,
+      "messages": 0,
+      "mood_history": []
+    },
+    "test_user": {
+      "created_at": "2025-12-03 21:53:50",
+      "sessions": 2,
+      "messages": 0,
+      "mood_history": []
+    },
+    "joshika": {
+      "created_at": "2025-12-03 22:08:57",
+      "sessions": 1,
+      "messages": 8,
+      "mood_history": [
+        {
+          "ts": "2025-12-03 22:09:00",
+          "score": 0.5106
+        },
+        {
+          "ts": "2025-12-03 22:09:11",
+          "score": -0.3412
+        },
+        {
+          "ts": "2025-12-03 22:09:28",
+          "score": 0.0
+        },
+        {
+          "ts": "2025-12-03 22:09:49",
+          "score": -0.5849
+        }
+      ]
+    }
+  },
+  "sessions": [
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:00",
+      "sender": "user",
+      "text": "Emotional Support",
+      "mood": null
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:00",
+      "sender": "bot",
+      "text": "\ud83d\ude0a That's good to hear! What's one thing that went well today?",
+      "mood": 0.5106
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:11",
+      "sender": "user",
+      "text": "I'm not in good mood",
+      "mood": null
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:11",
+      "sender": "bot",
+      "text": "\ud83e\udec2 I hear you \u2014 that sounds difficult. Want to try a short grounding exercise or talk more about it?",
+      "mood": -0.3412
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:28",
+      "sender": "user",
+      "text": "Health Awareness",
+      "mood": null
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:28",
+      "sender": "bot",
+      "text": "I noticed you're talking about health. Here are some suggestions:\nSorry, I don't have recommendations for 'mind' yet. Try: stress, sleep, diet, exercise, mindfulness, study, relax",
+      "mood": 0.0
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:49",
+      "sender": "user",
+      "text": "I had a very bad day",
+      "mood": null
+    },
+    {
+      "session_id": "joshika_1764779937",
+      "timestamp": "2025-12-03 22:09:49",
+      "sender": "bot",
+      "text": "\ud83e\udec2 I hear you \u2014 that sounds difficult. Want to try a short grounding exercise or talk more about it?",
+      "mood": -0.5849
+    }
+  ],
+  "global_stats": {
+    "total_sessions": 0,
+    "total_messages": 0,
+    "flags": 0
+  }
+}

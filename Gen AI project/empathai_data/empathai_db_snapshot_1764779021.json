@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "project_title": "EmpathAI ULTIMATE \u2014 Advanced Emotional & Health Companion",
+    "author_name": "Poola Joshika",
+    "roll_number": "XXXXXX",
+    "department": "CSE / AI & DS",
+    "college": "Your College Name Here",
+    "supervisor": "Guide Name Here",
+    "year": "2025"
+  },
+  "users": {
+    "demo_user": {
+      "created_at": "2025-12-03 21:32:44",
+      "sessions": 1,
+      "messages": 0,
+      "mood_history": []
+    },
+    "Joshik": {
+      "created_at": "2025-12-03 21:52:29",
+      "sessions": 1,
+      "messages": 0,
+      "mood_history": []
+    }
+  },
+  "sessions": [],
+  "global_stats": {
+    "total_sessions": 0,
+    "total_messages": 0,
+    "flags": 0
+  }
+}
